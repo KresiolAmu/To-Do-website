@@ -1,0 +1,27 @@
+{
+  "name": "to-do-website",
+  "version": "1.0.0",
+  "description": "A project to create an interactive website for creating and managing To-Do lists. This is a project following theodinproject.com curriculum.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KresiolAmu/To-Do-website.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/KresiolAmu/To-Do-website/issues"
+  },
+  "homepage": "https://github.com/KresiolAmu/To-Do-website#readme",
+  "devDependencies": {
+    "css-loader": "^7.1.2",
+    "html-webpack-plugin": "^5.6.5",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.103.0",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2"
+  }
+}
