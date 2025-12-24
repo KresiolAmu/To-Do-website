@@ -1,0 +1,285 @@
+/* I'm so tired to refine CSS */
+
+:root {
+    --white: #fff;
+    --black: #000;
+    --light-blue: #008fbb;
+    --list-hovered: #5f5f5f;
+    --gray: #292929;
+    --blue: rgb(0, 119, 139);
+    --dark-blue: rgb(0, 69, 82);
+    --modal-transparent: #00000088;
+    --submit-green: rgb(1, 117, 1);
+    --cancel-red: rgb(255, 150, 150);
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 1fr 5fr;
+}
+
+.sidebar {
+    background-color: var(--white);
+    color: var(--gray);
+    padding: 1rem 1.5rem 1rem 1.5rem;
+
+}
+
+.sidebar-li {
+    display: flex;
+    justify-content: space-between;
+}
+
+.sidebar .dated-task {
+    list-style: none;
+    font-size: 1.5rem;
+}
+
+.sidebar .dated-task li:hover {
+    background-color: var(--list-hovered);
+    color: var(--white);
+    border-radius: 10px;
+    padding: 5px;
+    cursor: pointer;
+}
+
+.sidebar-li button {
+    border: none;
+    cursor: pointer;
+}
+
+ul+h1 {
+    margin-top: 50px;
+}
+
+.projects-list li {
+    margin-top: 3px;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.projects-list li+button {
+    margin-top: 20px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--blue);
+    color: var(--white);
+    padding: 10px;
+    cursor: pointer;
+}
+
+.projects-list li+button:hover {
+    background-color: var(--dark-blue);
+}
+
+.projects-list li:hover {
+    font-weight: 900;
+}
+
+
+
+.mainContent {
+    position: relative;
+    background-color: var(--gray);
+    color: var(--white);
+    padding: 10px 20px 0px 20px;
+}
+
+.button-container {
+    display: flex;
+    margin-bottom: 10px;
+    justify-content: flex-end;
+}
+
+.button-container button {
+    /* padding: px; */
+    background-color: var(--list-hovered);
+    color: var(--white);
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+    height: 30px;
+    width: 100px;
+    cursor: pointer;
+}
+
+.button-container button:hover {
+    font-weight: 700;
+    background-color: var(--white);
+    color: var(--list-hovered);
+}
+
+.task-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 3vh;
+    font-size: 1.2rem;
+}
+
+.left-task,
+.right-task {
+    display: flex;
+    flex-wrap: wrap;
+    /* width: 30vw; */
+}
+
+.left-task .prio-indicator {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 25px;
+    margin-right: 5px;
+}
+
+.right-task * {
+    margin-left: 10px;
+}
+
+.add-task-button {
+    display: flex;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    bottom: 5vh;
+    right: 5vw;
+    width: 80px;
+    height: 80px;
+    aspect-ratio: 1 / 1;
+    background-color: var(--light-blue);
+    border: none;
+    border-radius: 10px;
+    font-size: 2rem;
+    padding: 10px;
+}
+
+.add-proj-modal {
+    display: flex;
+    position: fixed;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: translate(-2%, 0%);
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background-color: var(--modal-transparent);
+}
+
+.add-modal-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    background-color: var(--light-blue);
+    width: 400px;
+    padding: 15px 15px 10px 15px;
+    border-radius: 7px;
+    gap: 10px;
+}
+
+.add-modal-container h1 {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 100%;
+    /* border: 2px solid red; */
+}
+
+.add-modal-container .add-modal-input {
+    /* border: 2px solid blue; */
+    flex-basis: 100%;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    padding-left: 10px;
+}
+
+.add-modal-container .add-modal-cancel-btn,
+.add-modal-container .add-modal-submit-btn {
+    border: none;
+    flex-grow: 1;
+    border-radius: 3px;
+    height: 25px;
+    color: var(--white);
+
+    /* border: 2px solid green; */
+}
+
+.add-modal-container .add-modal-cancel-btn {
+    background-color: var(--cancel-red);
+}
+
+.add-modal-container .add-modal-submit-btn {
+    background-color: var(--submit-green);
+}
+
+.modal-container {
+    display: flex;
+    position: fixed;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: translate(-2%, 0%);
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background-color: var(--modal-transparent);
+}
+
+.modal-holder form {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    background-color: var(--light-blue);
+    width: 400px;
+    padding: 15px 15px 10px 15px;
+    border-radius: 7px;
+    gap: 10px;
+}
+
+.modal-holder form input[name="titleInput"],
+.modal-holder form input[name="descInput"] {
+    flex-grow: 1;
+    flex-basis: 100%;
+    padding-left: 5px;
+    height: 30px;
+}
+
+
+.modal-holder form input[name="dueInput"] {
+    flex-basis: 20%;
+}
+
+.modal-holder form label input {
+    /* padding-left: 10px; */
+    flex-basis: 20%;
+    margin-left: 10px;
+    margin-right: 5px;
+}
+
+.modal-holder form button[type="button"],
+.modal-holder form button[type="submit"] {
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+    width: 80px;
+    color: var(--white);
+    background-color: var(--submit-green);
+    /* margin-left: auto; */
+}
+
+.modal-holder form button[type="button"] {
+    margin-left: auto;
+    background-color: var(--cancel-red);
+}

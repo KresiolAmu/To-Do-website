@@ -1,0 +1,8 @@
+List of things to add and fix
+
+- to only show not completed task in All/Today/This week
+-- once checked, remove the task from list in All/Today/This week, re-render.
+
+- add which project the task is from in All/Today/This week
+
+- CSS
