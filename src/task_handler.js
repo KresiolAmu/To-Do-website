@@ -12,7 +12,6 @@ function retrieveAllTask() {
 
     getAll.forEach(currentKey => {
         const innerArray = retrieveProj(currentKey);
-        // alert(innerArray);
         innerArray.forEach(object => everything.push(object));
     })
 
@@ -42,7 +41,6 @@ function addProj(key, item) {
 
     proj.push(item);
 
-    // we're modifying localStorage here, so push the whole string instead of item
     saveProj(key, proj);
 }
 
@@ -50,8 +48,6 @@ function updateProj(id, item) {
     const [keyString, index] = findTaskId(id)
 
     const arrayRetrieve = retrieveProj(keyString);
-
-    // const indexToModify = arrayRetrieve.findIndex(currentIteration => currentIteration.id === item.id);
 
     if (index === -1) {
         return `Array to modify not found`;
@@ -161,12 +157,6 @@ function createDefaultProj() {
 }
 
 createDefaultProj();
-
-// console.log(Array.isArray(retrieveProj("projName")));
-
-// createDefaultProj();
-
-// retrieveAllTask();
 
 
 export {
